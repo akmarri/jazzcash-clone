@@ -1,0 +1,130 @@
+.qr-page {
+  min-height: 100vh;
+  background: var(--jc-gray-light);
+}
+
+.qr-content {
+  padding: 20px 16px;
+}
+
+.qr-tabs {
+  display: flex;
+  gap: 0;
+  background: var(--jc-white);
+  border-radius: var(--jc-radius);
+  overflow: hidden;
+  box-shadow: var(--jc-shadow);
+  margin-bottom: 20px;
+}
+
+.qr-tab {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  background: var(--jc-white);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--jc-gray);
+  transition: all 0.2s;
+}
+
+.qr-tab.active {
+  background: var(--jc-red);
+  color: var(--jc-white);
+}
+
+.qr-card {
+  background: var(--jc-white);
+  border-radius: var(--jc-radius-lg);
+  padding: 30px 24px;
+  box-shadow: var(--jc-shadow);
+  text-align: center;
+}
+
+.qr-user-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 24px;
+}
+
+.qr-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--jc-radius-full);
+  background: var(--jc-red);
+  color: var(--jc-white);
+  font-size: 22px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 4px;
+}
+
+.qr-name {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--jc-dark);
+}
+
+.qr-phone {
+  font-size: 13px;
+  color: var(--jc-gray);
+}
+
+.qr-code-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.qr-code {
+  width: 200px;
+  height: 200px;
+  padding: 8px;
+  background: var(--jc-white);
+  border-radius: var(--jc-radius);
+  border: 2px solid var(--jc-gray-200);
+}
+
+.qr-svg {
+  width: 100%;
+  height: 100%;
+}
+
+.qr-instruction {
+  font-size: 13px;
+  color: var(--jc-gray);
+  margin-bottom: 20px;
+}
+
+.qr-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.qr-action-btn {
+  flex: 1;
+  padding: 12px;
+  background: var(--jc-gray-light);
+  border: 1px solid var(--jc-gray-200);
+  border-radius: var(--jc-radius);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--jc-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: all 0.2s;
+}
+
+.qr-action-btn:hover {
+  background: var(--jc-gray-200);
+}
+
+.bottom-spacer {
+  height: 80px;
+}

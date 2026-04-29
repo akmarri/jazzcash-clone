@@ -1,0 +1,240 @@
+.send-money-page {
+  min-height: 100vh;
+  background: var(--jc-gray-light);
+}
+
+.send-content {
+  padding: 20px 16px;
+}
+
+.send-section {
+  margin-bottom: 20px;
+}
+
+.send-section-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--jc-gray);
+  margin-bottom: 12px;
+}
+
+.contacts-scroll {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+  -webkit-overflow-scrolling: touch;
+}
+
+.contacts-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.contact-chip {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  background: var(--jc-white);
+  border: 2px solid transparent;
+  border-radius: var(--jc-radius);
+  padding: 12px 16px;
+  min-width: 72px;
+  transition: all 0.2s;
+  box-shadow: var(--jc-shadow);
+}
+
+.contact-chip.selected {
+  border-color: var(--jc-red);
+  background: #FFF5F5;
+}
+
+.contact-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--jc-radius-full);
+  background: var(--jc-red);
+  color: var(--jc-white);
+  font-size: 12px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-name {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--jc-dark);
+}
+
+.send-form {
+  background: var(--jc-white);
+  border-radius: var(--jc-radius-lg);
+  padding: 20px;
+  box-shadow: var(--jc-shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.amount-input .input-field {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.quick-amounts {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.quick-amount-btn {
+  flex: 1;
+  padding: 8px;
+  background: var(--jc-gray-light);
+  border: 1px solid var(--jc-gray-200);
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--jc-dark);
+  transition: all 0.2s;
+}
+
+.quick-amount-btn:hover {
+  background: #FFF5F5;
+  border-color: var(--jc-red);
+  color: var(--jc-red);
+}
+
+.purpose-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.purpose-tag {
+  padding: 8px 16px;
+  background: var(--jc-gray-light);
+  border: 1px solid var(--jc-gray-200);
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--jc-dark);
+  transition: all 0.2s;
+}
+
+.purpose-tag.active {
+  background: var(--jc-red);
+  color: var(--jc-white);
+  border-color: var(--jc-red);
+}
+
+.send-error {
+  color: var(--jc-red);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.send-btn {
+  width: 100%;
+  padding: 16px;
+  background: var(--jc-red);
+  color: var(--jc-white);
+  border: none;
+  border-radius: var(--jc-radius);
+  font-size: 16px;
+  font-weight: 700;
+  transition: all 0.2s;
+  box-shadow: 0 4px 14px rgba(220, 31, 40, 0.4);
+}
+
+.send-btn:hover {
+  background: var(--jc-red-dark);
+}
+
+.send-btn.secondary {
+  background: var(--jc-gray-light);
+  color: var(--jc-dark);
+  box-shadow: none;
+}
+
+.send-btn.secondary:hover {
+  background: var(--jc-gray-200);
+}
+
+.confirm-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.confirm-card {
+  background: var(--jc-white);
+  border-radius: var(--jc-radius-lg);
+  padding: 24px 20px;
+  box-shadow: var(--jc-shadow);
+}
+
+.confirm-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--jc-dark);
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.confirm-details {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.confirm-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  color: var(--jc-gray);
+}
+
+.confirm-value {
+  font-weight: 600;
+  color: var(--jc-dark);
+}
+
+.confirm-value.highlight {
+  color: var(--jc-red);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.confirm-divider {
+  height: 1px;
+  background: var(--jc-gray-200);
+}
+
+.confirm-row.total {
+  font-weight: 700;
+  color: var(--jc-dark);
+  font-size: 16px;
+}
+
+.confirm-row.total .confirm-value {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--jc-red);
+}
+
+.confirm-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.confirm-actions .send-btn {
+  flex: 1;
+}
+
+.bottom-spacer {
+  height: 80px;
+}
