@@ -1,4 +1,4 @@
-import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
+import { HashRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import { useApp } from './context/useApp';
 import Login from './pages/Login/Login';
 import Register from './pages/Register/Register';
