@@ -1,0 +1,126 @@
+.topup-page {
+  min-height: 100vh;
+  background: var(--jc-gray-light);
+}
+
+.topup-content {
+  padding: 20px 16px;
+}
+
+.topup-form {
+  background: var(--jc-white);
+  border-radius: var(--jc-radius-lg);
+  padding: 20px;
+  box-shadow: var(--jc-shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.operator-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.operator-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.operator-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 12px 6px;
+  background: var(--jc-gray-light);
+  border: 2px solid transparent;
+  border-radius: var(--jc-radius);
+  transition: all 0.2s;
+}
+
+.operator-card.active {
+  border-color: var(--op-color);
+  background: var(--jc-white);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.operator-badge {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--jc-radius-full);
+  color: var(--jc-white);
+  font-size: 16px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.operator-name {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--jc-dark);
+}
+
+.amount-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.topup-amounts-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.topup-amount-btn {
+  padding: 10px 6px;
+  background: var(--jc-gray-light);
+  border: 1px solid var(--jc-gray-200);
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--jc-dark);
+  transition: all 0.2s;
+}
+
+.topup-amount-btn.active {
+  background: var(--jc-red);
+  color: var(--jc-white);
+  border-color: var(--jc-red);
+}
+
+.topup-amount-btn:hover {
+  border-color: var(--jc-red);
+}
+
+.topup-error {
+  color: var(--jc-red);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.topup-btn {
+  width: 100%;
+  padding: 16px;
+  background: var(--jc-red);
+  color: var(--jc-white);
+  border: none;
+  border-radius: var(--jc-radius);
+  font-size: 16px;
+  font-weight: 700;
+  transition: all 0.2s;
+  box-shadow: 0 4px 14px rgba(220, 31, 40, 0.4);
+}
+
+.topup-btn:hover {
+  background: var(--jc-red-dark);
+}
+
+.bottom-spacer {
+  height: 80px;
+}

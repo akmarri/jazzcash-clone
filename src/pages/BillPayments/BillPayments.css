@@ -1,0 +1,136 @@
+.bill-page {
+  min-height: 100vh;
+  background: var(--jc-gray-light);
+}
+
+.bill-content {
+  padding: 20px 16px;
+}
+
+.bill-section-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--jc-dark);
+  margin-bottom: 16px;
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.category-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  background: var(--jc-white);
+  border: none;
+  border-radius: var(--jc-radius-lg);
+  padding: 24px 12px;
+  box-shadow: var(--jc-shadow);
+  transition: all 0.2s;
+}
+
+.category-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--jc-shadow-lg);
+}
+
+.category-icon {
+  font-size: 32px;
+}
+
+.category-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--jc-dark);
+}
+
+.back-to-categories {
+  background: none;
+  border: none;
+  color: var(--jc-red);
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  padding: 0;
+}
+
+.selected-category-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.category-icon-lg {
+  font-size: 36px;
+}
+
+.selected-category-header h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--jc-dark);
+}
+
+.bill-form {
+  background: var(--jc-white);
+  border-radius: var(--jc-radius-lg);
+  padding: 20px;
+  box-shadow: var(--jc-shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.company-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.company-option {
+  padding: 10px 16px;
+  background: var(--jc-gray-light);
+  border: 1px solid var(--jc-gray-200);
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--jc-dark);
+  transition: all 0.2s;
+}
+
+.company-option.active {
+  background: var(--jc-red);
+  color: var(--jc-white);
+  border-color: var(--jc-red);
+}
+
+.bill-error {
+  color: var(--jc-red);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.pay-btn {
+  width: 100%;
+  padding: 16px;
+  background: var(--jc-red);
+  color: var(--jc-white);
+  border: none;
+  border-radius: var(--jc-radius);
+  font-size: 16px;
+  font-weight: 700;
+  transition: all 0.2s;
+  box-shadow: 0 4px 14px rgba(220, 31, 40, 0.4);
+}
+
+.pay-btn:hover {
+  background: var(--jc-red-dark);
+}
+
+.bottom-spacer {
+  height: 80px;
+}
