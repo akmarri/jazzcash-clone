@@ -1,0 +1,89 @@
+.register-page {
+  min-height: 100vh;
+  background: linear-gradient(160deg, var(--jc-red) 0%, var(--jc-red-dark) 40%, var(--jc-dark) 100%);
+  display: flex;
+  flex-direction: column;
+}
+
+.register-header {
+  padding: 40px 20px 20px;
+  text-align: center;
+}
+
+.register-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.register-form-container {
+  flex: 1;
+  background: var(--jc-white);
+  border-radius: 28px 28px 0 0;
+  padding: 28px 24px 40px;
+}
+
+.register-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--jc-dark);
+  margin-bottom: 4px;
+}
+
+.register-desc {
+  font-size: 14px;
+  color: var(--jc-gray);
+  margin-bottom: 24px;
+}
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.register-error {
+  color: var(--jc-red);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.register-btn {
+  width: 100%;
+  padding: 16px;
+  background: var(--jc-red);
+  color: var(--jc-white);
+  border: none;
+  border-radius: var(--jc-radius);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  transition: all 0.2s;
+  box-shadow: 0 4px 14px rgba(220, 31, 40, 0.4);
+  margin-top: 4px;
+}
+
+.register-btn:hover {
+  background: var(--jc-red-dark);
+  transform: translateY(-1px);
+}
+
+.register-footer {
+  margin-top: 24px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.register-footer p {
+  font-size: 14px;
+  color: var(--jc-gray);
+}
+
+.login-link {
+  color: var(--jc-red);
+  font-weight: 700;
+  font-size: 15px;
+}
